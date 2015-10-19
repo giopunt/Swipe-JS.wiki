@@ -1,3 +1,10 @@
-A simple library to detect swipes, u can initialize it with:
+A simple library to detect swipes, you can initialize it with:
 
-var Swipe = new Swipe(document);
+**touch screen only**
+
+```javascript
+var docSwipe = new Swipe(document, {
+    onSwipeLeft: function(){ console.log('onswipeleft') },
+    onSwipeRight: function(){ console.log('onswiperight') }
+});   
+```
